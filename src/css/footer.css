@@ -1,0 +1,63 @@
+:root {
+    --bg-principal1: #ffa500;
+    --bg-principal2: #fff;
+    --bg-principal3: #000;
+    --bg-principal4: #5252522c;
+    --bg-principal5: #5f5e5e1e;
+    --bg-principal6: #ffa60057;
+    --color-principal1: #fff;
+    --color-principal2: #000;
+    --color-principal3: #ffa500;
+    --color-principal4: #535353;
+}
+
+.footer{
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    .logo-footer{
+        h2{
+            font-size: 4rem;
+            font-family: monospace;
+            span{
+                color: var(--color-principal3);
+            }
+        }
+    }
+    .nav-footer{
+        .nav-header{
+            .menu{
+                display: flex;
+                gap: 10px;
+                .item-menu{
+                    a{
+                        text-decoration: none;
+                        color: var(--color-principal4);
+                        font-size: 18px;
+                    }
+                }
+            }
+        }
+    }
+    .redes-socias-footer{
+        .redes{
+            display: flex;
+            gap: 15px;
+            i{
+                font-size: 1.5rem;
+            }
+        }
+    }
+    .line-footer{
+        width: 100%;
+        height: 1px;
+        background: var(--bg-principal4);
+    }
+    .copyright{
+        p{
+            color: var(--color-principal4);
+        }
+    }
+}

@@ -1,0 +1,1628 @@
+/* --- MOBILE PIQUENO --- */
+
+/* iPhone SE, Galaxy S8 e similares */
+
+@media screen and (min-width:320px) {
+    .header {
+        .logo-header {
+            font-size: 1.5rem;
+        }
+
+        .container {
+            .nav-header {
+                display: none;
+            }
+
+            .btn-header {
+                display: none;
+            }
+
+            .menu-btn {
+                display: flex;
+            }
+        }
+    }
+
+    .menu-mobile-tablet{
+        display: flex;
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 11px;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 25px;
+                }
+
+                h1 {
+                    font-size: 2rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 100%;
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 2.5rem;
+                    margin: 0% 0 10% 0;
+                }
+
+                .content {
+                    margin: 5% 0 0% 0;
+                }
+            }
+
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.1rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+
+    .footer {
+        .logo-footer {
+            h2 {
+                font-size: 3rem;
+            }
+        }
+
+        .nav-footer {
+            .nav-header {
+                .menu {
+                    .item-menu {
+                        a {
+                            font-size: 15px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .copyright {
+            p {
+                text-align: center;
+            }
+        }
+    }
+}
+
+/* Mobile Medio - iPhone 12, 13, 14*/
+
+@media screen and (min-width:375px) {
+    .header {
+        .container {
+            .nav-header {
+                display: none;
+            }
+
+            .btn-header {
+                display: none;
+            }
+            .menu-btn {
+                display: flex;
+            }
+        }
+    }
+
+    .menu-mobile-tablet{
+        display: flex;
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 4rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 11px;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 25px;
+                }
+
+                h1 {
+                    font-size: 2rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+                padding: 0 20px;
+
+                .itens {
+                    margin: auto;
+                    width: 100%;
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 2.5rem;
+                    margin: 0% 0 10% 0;
+                }
+
+                .content {
+                    margin: 5% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.1rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+
+    .footer {
+        .logo-footer {
+            h2 {
+                font-size: 3rem;
+            }
+        }
+
+        .nav-footer {
+            .nav-header {
+                .menu {
+                    .item-menu {
+                        a {
+                            font-size: 15px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .copyright {
+            p {
+                text-align: center;
+            }
+        }
+    }
+}
+
+/* Mobile Grande - iPhone Pro Max, Androids grandes */
+
+@media screen and (min-width:425px) {
+    .header {
+        .container {
+            .nav-header {
+                display: none;
+            }
+
+            .btn-header {
+                display: none;
+            }
+            .menu-btn {
+                display: flex;
+            }
+        }
+    }
+
+    .menu-mobile-tablet{
+        display: flex;
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 4rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 11px;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 25px;
+                }
+
+                h1 {
+                    font-size: 2rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 100%;
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 2.5rem;
+                    margin: 0% 0 10% 0;
+                }
+
+                .content {
+                    margin: 5% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.1rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+
+    .footer {
+        .logo-footer {
+            h2 {
+                font-size: 3rem;
+            }
+        }
+
+        .nav-footer {
+            .nav-header {
+                .menu {
+                    .item-menu {
+                        a {
+                            font-size: 15px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .copyright {
+            p {
+                text-align: center;
+            }
+        }
+    }
+}
+
+/* Mobile Landscape / Phablet */
+
+@media screen and (min-width:480px) {
+    .header {
+        .container {
+            .nav-header {
+                display: none;
+            }
+
+            .btn-header {
+                display: none;
+            }
+            .menu-btn {
+                display: flex;
+            }
+        }
+    }
+
+    .menu-mobile-tablet{
+        display: flex;
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 4rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 11px;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 25px;
+                }
+
+                h1 {
+                    font-size: 2rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 100%;
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 2.5rem;
+                    margin: 0% 0 10% 0;
+                }
+
+                .content {
+                    margin: 5% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.1rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+
+    .footer {
+        .logo-footer {
+            h2 {
+                font-size: 3rem;
+            }
+        }
+
+        .nav-footer {
+            .nav-header {
+                .menu {
+                    .item-menu {
+                        a {
+                            font-size: 15px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .copyright {
+            p {
+                text-align: center;
+            }
+        }
+    }
+}
+
+/* TABLETE*/
+
+/* Tablet Pequeno - iPad Mini em portrait */
+
+@media screen and (min-width:600px) {
+    .header {
+        .container {
+            .nav-header {
+                display: none;
+            }
+
+            .btn-header {
+                display: none;
+            }
+            .menu-btn {
+                display: none;
+            }
+        }
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 8rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 1rem;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 45px;
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 20%;
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 3rem;
+                    margin: 0px 0px 5% 0px;
+                }
+
+                .content {
+                    margin: 5% 0px 0px 0px;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* Tablet Padrao - iPad, iPad Air portrait */
+
+@media screen and (min-width:768px) {
+    .header {
+        .container {
+            .nav-header {
+                display: flex;
+            }
+
+            .btn-header {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+        }
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 8rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 1rem;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 45px;
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 20%;
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 3rem;
+                    margin: 0% 0 10% 0;
+                }
+
+                .content {
+                    margin: 5% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* Tablet Landscape / Tablet Grande */
+
+@media screen and (min-width:900px) {
+    .header {
+        .container {
+            .nav-header {
+                display: flex;
+            }
+
+            .btn-header {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+        }
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 8rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 1rem;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 45px;
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 20%;
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 3rem;
+                    margin: 0% 0 10% 0;
+                }
+
+                .content {
+                    margin: 5% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* Tablet Grande / iPad Pro */
+
+@media screen and (min-width:1024px) {
+    .header {
+        .container {
+            .nav-header {
+                display: flex;
+            }
+
+            .btn-header {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+        }
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 8rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 1rem;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 45px;
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 20%;
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 3rem;
+                    margin: 0% 0 10% 0;
+                }
+
+                .content {
+                    margin: 5% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* --- DESkTOP --- */
+
+/* Laptop Pequeno / Desktop HD */
+
+@media screen and (min-width:1200px) {
+    .header {
+        .container {
+            .nav-header {
+                display: flex;
+            }
+
+            .btn-header {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+        }
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 8rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 1rem;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 45px;
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 20%;
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 4rem;
+                    margin: 5% 0 10% 0;
+                }
+
+                .content {
+                    margin: 25% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* Desktop Padrao / Full HD 1080p */
+
+@media screen and (min-width:1366px) {
+    .header {
+        .container {
+            .nav-header {
+                display: flex;
+            }
+
+            .btn-header {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+        }
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 8rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 1rem;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 45px;
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 20%;
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 4rem;
+                    margin: 5% 0 10% 0;
+                }
+
+                .content {
+                    margin: 25% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* Desktop Grande / Full HD 1920px */
+
+@media screen and (min-width:1440px) {
+    .header {
+        .container {
+            .nav-header {
+                display: flex;
+            }
+
+            .btn-header {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+        }
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 8rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 1rem;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 45px;
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 20%;
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 4rem;
+                    margin: 5% 0 10% 0;
+                }
+
+                .content {
+                    margin: 25% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* Desktop Full HD Real*/
+
+@media screen and (min-width:1920px) {
+    .header {
+        .container {
+            .nav-header {
+                display: flex;
+            }
+
+            .btn-header {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+        }
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 8rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 1rem;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 45px;
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 20%;
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 4rem;
+                    margin: 5% 0 10% 0;
+                }
+
+                .content {
+                    margin: 25% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* --- TELAS GIGANTES --- */
+/* 2K / QHD */
+
+@media screen and (min-width:2560px) {
+    .header {
+        .container {
+            .nav-header {
+                display: flex;
+            }
+
+            .btn-header {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+        }
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 8rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 1rem;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 45px;
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 20%;
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 4rem;
+                    margin: 5% 0 10% 0;
+                }
+
+                .content {
+                    margin: 25% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* 4K / Smart TV */
+
+@media screen and (min-width:3840px) {
+    .header {
+        .container {
+            .nav-header {
+                display: flex;
+            }
+
+            .btn-header {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+        }
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 8rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 1rem;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 45px;
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 20%;
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 4rem;
+                    margin: 5% 0 10% 0;
+                }
+
+                .content {
+                    margin: 25% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* 8K / TV gigante - ultima dimensao */
+
+@media screen and (min-width:7680px) {
+    .header {
+        .container {
+            .nav-header {
+                display: flex;
+            }
+
+            .btn-header {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+        }
+    }
+
+    .main {
+        .hero {
+            .container {
+                h1 {
+                    font-size: 8rem;
+                }
+            }
+        }
+
+        .cardapio {
+            .cardapio-content {
+                .subtitulo {
+                    font-size: 1rem;
+                }
+
+                .subtitulo::before,
+                .subtitulo::after {
+                    width: 45px;
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+            }
+
+            .cardapio-itens {
+                display: flex;
+                flex-direction: column;
+
+                .itens {
+                    margin: auto;
+                    width: 20%;
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+
+            .cardapio-cards {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+
+            .about-content {
+                h1 {
+                    font-size: 4rem;
+                    margin: 5% 0 10% 0;
+                }
+
+                .content {
+                    margin: 25% 0 0% 0;
+                }
+            }
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+
+            .container-form {
+                .form {
+                    width: 100%;
+
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
